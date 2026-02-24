@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "College department website project. Deployed on Internet Computer (ICP). User is updating department references from science-related names to 'Bachelor of Business Administration (BBA)'.",
+  "architectural_notes": [
+    "Hosted on Internet Computer (ICP) via Caffeine; accessible at a canister URL (<canister-id>.icp0.io)"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-search-all-frontend-components-for-any-text-referencing-a-department-of-science-computer-science-science-department-or-similar-science-related-department-names-replace-every-such-occurrence-with-bachelor-of-business-administration-bba-across-all-sections-including-the-header-herocard-aboutsection-facultysection-coursessection-contactinfocard-footer-and-any-other-components-where-such-references-exist",
+      "title": "Search all frontend components for any text referencing a 'Department of Science', 'Computer Science', 'Science Department', or similar science-related department names. Replace every such occurrence with 'Bachelor of Business Administration (BBA)' across all sections including the Header, HeroCard, AboutSection, FacultySection, CoursesSection, ContactInfoCard, Footer, and any other components where such references exist.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "gameProjectType": "none",
+  "projectName": "College Department Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

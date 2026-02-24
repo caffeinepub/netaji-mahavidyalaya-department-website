@@ -1,0 +1,17 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH teal-green academic color system, Inter/Merriweather fonts, and card shadow utility for the Netaji Mahavidyalaya departmental website.",
+  "frontend/tailwind.config.js": "Tailwind configuration with teal-green primary palette, Inter/Merriweather font families, extended border-radius and box-shadow tokens mapped to OKLCH CSS variables.",
+  "frontend/src/hooks/useQueries.ts": "React Query mutation hook `useSendMessage` that calls the backend `sendMessage` method and invalidates the messages query cache on success.",
+  "frontend/src/App.tsx": "Root application component that composes the full page layout — sticky header, two-column responsive grid (main content + sidebar), and footer — by assembling all section components.",
+  "frontend/src/components/Header.tsx": "Sticky responsive header with NM logo badge, college name, and \"Bachelor of Business Administration (BBA)\" as the department subtitle, plus desktop nav links and mobile hamburger toggle menu.",
+  "frontend/src/components/HeroCard.tsx": "Hero card featuring the college banner image with gradient overlay, \"Bachelor of Business Administration (BBA)\" department heading, welcome text, CTA buttons, and an Important Notice panel.",
+  "frontend/src/components/AboutSection.tsx": "About the Department section card with descriptive text referencing the BBA department established in 1948, plus three highlight stat cards (Est. 1948, Industry Links, 500+ Alumni).",
+  "frontend/src/components/FacultySection.tsx": "Faculty & Staff section with a responsive 2-column grid of faculty cards showing initials avatar, name, role, specialization, and email — updated with Dr. Arnab Samanta (Head of Department), Dr. Biswanath Garai (Professor), Istu Roy (Associate Professor), and Aditi Roy (Professor).",
+  "frontend/src/components/CoursesSection.tsx": "Courses Offered section listing three BBA programme cards — BBA (Honours), BBA (General), and B.A./B.Com with Business Application — with name, badge, description, duration, and intake details.",
+  "frontend/src/components/EventsSection.tsx": "Upcoming Events section with a divided list of four events showing type badge, title, date, venue, and action link.",
+  "frontend/src/components/GallerySection.tsx": "Gallery section displaying exactly 4 uploaded campus photos (WA0068–WA0071) in a 2×2 responsive grid with hover zoom effect and a click-to-open lightbox overlay.",
+  "frontend/src/components/QuickLinksCard.tsx": "Sidebar Quick Links card with four icon-labelled navigation buttons for Admission, Syllabus, Examination, and Student Handbook.",
+  "frontend/src/components/ContactInfoCard.tsx": "Sidebar Contact Info card displaying department address, phone, and email with icon decorations.",
+  "frontend/src/components/ContactForm.tsx": "Sidebar contact form with Name, Email, and Message fields; submits to the backend via `useSendMessage`, shows inline loading/success/error states.",
+  "frontend/src/components/Footer.tsx": "Page footer with dynamic year, college copyright, and caffeine.ai attribution link with UTM tracking."
+}

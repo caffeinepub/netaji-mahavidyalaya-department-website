@@ -1,0 +1,51 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-24T15:37:59.051Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Search all frontend components for any text referencing a 'Department of Science', 'Computer Science', 'Science Department', or similar science-related department names. Replace every such occurrence with 'Bachelor of Business Administration (BBA)' across all sections including the Header, HeroCard, AboutSection, FacultySection, CoursesSection, ContactInfoCard, Footer, and any other components where such references exist.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/index.html",
+          "frontend/src/components/Header.tsx",
+          "frontend/src/components/HeroCard.tsx",
+          "frontend/src/components/AboutSection.tsx",
+          "frontend/src/components/FacultySection.tsx",
+          "frontend/src/components/CoursesSection.tsx",
+          "frontend/src/components/ContactInfoCard.tsx",
+          "frontend/src/components/Footer.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Header.tsx",
+          "frontend/src/components/HeroCard.tsx",
+          "frontend/src/components/AboutSection.tsx",
+          "frontend/src/components/CoursesSection.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/AboutSection.tsx",
+    "frontend/src/components/CoursesSection.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/components/HeroCard.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-search-all-frontend-components-for-any-text-referencing-a-department-of-science-computer-science-science-department-or-similar-science-related-department-names-replace-every-such-occurrence-with-bachelor-of-business-administration-bba-across-all-sections-including-the-header-herocard-aboutsection-facultysection-coursessection-contactinfocard-footer-and-any-other-components-where-such-references-exist",
+      "featureTitle": "Search all frontend components for any text referencing a 'Department of Science', 'Computer Science', 'Science Department', or similar science-related department names. Replace every such occurrence with 'Bachelor of Business Administration (BBA)' across all sections including the Header, HeroCard, AboutSection, FacultySection, CoursesSection, ContactInfoCard, Footer, and any other components where such references exist.",
+      "files": [
+        "frontend/src/components/AboutSection.tsx",
+        "frontend/src/components/CoursesSection.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/components/HeroCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

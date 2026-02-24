@@ -1,0 +1,64 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace science department references with Bachelor of Business Administration (BBA)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Replace all 'Computer Science' and 'Department of Science' references with 'Bachelor of Business Administration (BBA)' across all frontend components",
+      "acceptanceCriteria": [
+        "No visible text on the page reads 'Computer Science', 'Department of Science', or any science-related department name.",
+        "All instances of the science department name are replaced with 'Bachelor of Business Administration (BBA)'.",
+        "The replacement is applied consistently in the Header navigation, HeroCard welcome text, AboutSection description, FacultySection heading, CoursesSection programme cards, ContactInfoCard, Footer, and page title.",
+        "The page renders without errors after the changes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the page <title> tag to reference 'Bachelor of Business Administration (BBA)' instead of any science department references."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Replace any 'Computer Science' or 'Department of Science' text in the college brand name, navigation links, or aria-labels with 'Bachelor of Business Administration (BBA)'."
+        },
+        {
+          "path": "frontend/src/components/HeroCard.tsx",
+          "operation": "modify",
+          "description": "Replace any 'Computer Science' or 'Department of Science' references in the welcome heading, subheading, or description text with 'Bachelor of Business Administration (BBA)'."
+        },
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "modify",
+          "description": "Update the 'About the Department' section heading and any descriptive text that mentions 'Computer Science' or 'Department of Science' to reference 'Bachelor of Business Administration (BBA)' instead."
+        },
+        {
+          "path": "frontend/src/components/FacultySection.tsx",
+          "operation": "modify",
+          "description": "Replace 'Computer Science department' or similar science department references in the section heading or faculty descriptions with 'Bachelor of Business Administration (BBA)'."
+        },
+        {
+          "path": "frontend/src/components/CoursesSection.tsx",
+          "operation": "modify",
+          "description": "Update programme card names, descriptions, or any text that references 'Computer Science' or science-related programmes to use 'Bachelor of Business Administration (BBA)' instead."
+        },
+        {
+          "path": "frontend/src/components/ContactInfoCard.tsx",
+          "operation": "modify",
+          "description": "Replace any 'Computer Science' or 'Department of Science' references in the contact card heading or address details with 'Bachelor of Business Administration (BBA)'."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Update any 'Computer Science' or 'Department of Science' text in the footer copyright or attribution area to reference 'Bachelor of Business Administration (BBA)'."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Check for and replace any 'Computer Science' or 'Department of Science' references in component props, aria-labels, or page metadata with 'Bachelor of Business Administration (BBA)'."
+        }
+      ]
+    }
+  ]
+}

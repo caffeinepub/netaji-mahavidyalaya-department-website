@@ -1,0 +1,41 @@
+{
+  "kind": "build_request",
+  "title": "Replace science department references with Bachelor of Business Administration (BBA)",
+  "projectName": "BBA Department Website",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Search all frontend components for any text referencing a 'Department of Science', 'Computer Science', 'Science Department', or similar science-related department names. Replace every such occurrence with 'Bachelor of Business Administration (BBA)' across all sections including the Header, HeroCard, AboutSection, FacultySection, CoursesSection, ContactInfoCard, Footer, and any other components where such references exist.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-recent"
+        ],
+        "quotes": [
+          "If there is any department of science,then change it as Bachelor of business administration",
+          "Ok change the department of computer science as Bachelor of business administration (BBA)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No visible text on the page reads 'Computer Science', 'Department of Science', or any science-related department name.",
+        "All instances of the science department name are replaced with 'Bachelor of Business Administration (BBA)'.",
+        "The replacement is applied consistently in the Header navigation, HeroCard welcome text, AboutSection description, FacultySection heading, CoursesSection programme cards, ContactInfoCard, Footer, and page title.",
+        "The page renders without errors after the changes."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change any other content, layout, or styling — only replace science/Computer Science department name references.",
+    "Do not modify files listed in frontend.immutablePaths."
+  ],
+  "nonGoals": [
+    "Adding new BBA-specific course listings or faculty members.",
+    "Redesigning the page layout or visual theme.",
+    "Updating backend data or message store logic."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
